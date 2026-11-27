@@ -1,7 +1,7 @@
 # ECO372H5F — Problem Set 2
 
-**Your name:** [ ]
-**Student number:** [ ]
+**Your name:** [William Mitchell]
+**Student number:** [1007837236]
 
 An open-ended empirical paper. You choose the question, the public data, and the design; this repository
 is the reproducible spine that produces your results. See the handout for the full brief and the rubric.
@@ -48,3 +48,4 @@ responsible for everything you submit — including the choice of question and d
 of the marks are, and which is yours to make.
 
 > _Your AI-use note:_
+I have not used any AI in the process of doing this assignment
