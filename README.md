@@ -12,19 +12,30 @@ is the reproducible spine that produces your results. See the handout for the fu
 3. `01_build.do` cleans it into `data/analysis.dta`; `02_analysis.do` estimates your design, runs your robustness check, and writes the results table and figure to `output/`.
 4. Write the paper in `paper/paper_template.tex`; its results table is pulled in with `\input` — no hand-typed numbers.
 
-## Run
-Open Stata in this folder (or `cd` to it) and:
-```
-do master.do
-```
-This regenerates the cleaned data, every estimate, and every table and figure from scratch.
+## How to run it
+1. Download or clone this repository ensure python version 3.14 or later is installed, along with pip and the required packages (see below).
+2. Install Jupyter by following instructions here https://docs.jupyter.org/en/latest/install/notebook-classic.html 
+3. Type:
+   ```
+   pip install numpy
+   pip install pandas
+   pip install geopandas
+   pip install requests
+   pip install diff_diff
+   pip install matplotlib.pyplot
+   jupyter execute Eco372_PS1.ipynb
+   
+   ```
+   That runs the jupyter notebook with all of the assignement code in it, and writes all tables into `output/` and all figures into the base directory.
 
+   To look at my code open the notebook file in VSCode or any other Python supporting IDE, or type:
+   ```
+   python -m notebook
+   ```
+   in the repo directory and then navigate to the notebook to open it in browser instead
 ## Layout
 ```
-master.do            runs everything
-code/01_build.do     raw -> clean analysis dataset
-code/02_analysis.do  design, results, REQUIRED robustness check, table, figure
-data/raw/            your raw data (or a script that fetches it)
+eco372-ps2.ipynb     fetches the data from the Toronto Open Data Portal and runs everything
 output/              generated table (results.tex) and figure(s) — committed
 paper/               your paper; \inputs output/results.tex
 proposal/            your Week-8 proposal
@@ -48,4 +59,4 @@ responsible for everything you submit — including the choice of question and d
 of the marks are, and which is yours to make.
 
 > _Your AI-use note:_
-I have not used any AI in the process of doing this assignment
+I have not used any AI in the process of doing this assignment.
